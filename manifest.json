@@ -1,0 +1,10 @@
+{
+	"id": "garden-soil-calculator",
+	"name": "Garden Soil Calculator",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Work out how much soil, compost or mulch your beds and pots need, in litres and bags, from a simple list inside your notes.",
+	"author": "Justas Arbatauskis",
+	"authorUrl": "https://sodybai.lt/",
+	"isDesktopOnly": false
+}

@@ -1,0 +1,19 @@
+.garden-soil-table {
+	width: 100%;
+}
+
+.garden-soil-total {
+	font-weight: var(--font-semibold);
+}
+
+.garden-soil-result {
+	margin-top: var(--size-4-2);
+	padding: var(--size-4-2) var(--size-4-3);
+	border-radius: var(--radius-s);
+	background-color: var(--background-secondary);
+	border-inline-start: 3px solid var(--color-green);
+}
+
+.garden-soil-error {
+	color: var(--text-error);
+}
